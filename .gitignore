@@ -1,0 +1,29 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Maven Wrapper
+/mvnw
+/mvnw.cmd
+
+# Build outputs
+*.jar
+*.war
+
+# Other
+.classpath
+.project
+.settings/
